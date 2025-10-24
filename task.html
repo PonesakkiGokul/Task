@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Listing</title>
+<style>
+  
+  /* General Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 20px;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #222;
+  }
+
+  /* Product Card */
+  .product-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+  }
+
+  .product-card img {
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.3s ease;
+    cursor: zoom-in;
+  }
+
+  .product-card img:hover {
+    transform: scale(1.2);
+  }
+
+  .product-info {
+    flex: 1;
+    padding: 20px;
+  }
+
+  .product-info h2 {
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+    color: #111;
+  }
+
+  .product-info p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+    color: #555;
+  }
+
+  .price {
+    font-size: 1.5rem;
+    color: #e63946;
+    margin-bottom: 15px;
+  }
+
+  .buy-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #457b9d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  }
+
+  .buy-btn:hover {
+    background: #1d3557;
+  }
+
+  /* Responsive Gallery */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+  .gallery img {
+    width: 100%;
+    border-radius: 8px;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.2);
+  }
+
+  @media (max-width: 768px) {
+    .product-card {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .product-info {
+      text-align: center;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Product Listing</h1>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/736x/39/f7/72/39f77274068bf4ef663a3cd39a10b6d0.jpg" alt="Product Image">
+    <div class="product-info">
+      <style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    padding: 20px;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1d3557;
+  }
+
+  .product-list {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .product-list ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .product-list li {
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    background: #e9ecef;
+    border-radius: 5px;
+    transition: background 0.3s, transform 0.2s;
+    cursor: pointer;
+  }
+
+  .product-list li:hover {
+    background: #457b9d;
+    color: #fff;
+    transform: translateX(5px);
+  }
+
+  @media (max-width: 768px) {
+    .product-list li {
+      font-size: 0.95rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<h1>Our Products</h1>
+
+<div class="product-list">
+  <ul>
+    <li>Large Bow</li>
+    <li>Head Band</li>
+    <li>SCrunchies</li>
+  </ul>
+</div>
+
+     <div class="price-btn-wrapper">
+  <div class="price">$59.99</div>
+  <a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+<style>
+.price-btn-wrapper {
+  text-align: center; /* centers inline/block elements */
+  margin: 20px 0;
+}
+
+.price-btn-wrapper .price {
+  font-size: 1.5rem;
+  color: #e63946;
+  margin-bottom: 10px;
+}
+
+.price-btn-wrapper .buy-btn {
+  display: inline-block; /* ensures it's centered */
+  padding: 10px 20px;
+  background: #457b9d;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.price-btn-wrapper .buy-btn:hover {
+  background: #1d3557;
+  transform: scale(1.05);
+}
+</style>
+
+      <div class="features">
+  <h2>Product Features</h2>
+  <ul>
+    <li>✅ <strong>High Quality Material</strong> – durable and premium feel</li>
+    <li>📦 <strong>Compact & Portable</strong> – easy to carry and use</li>
+    <li>🎨 <strong>Modern Design</strong> – fits in any decor</li>
+    <li>🛠 <strong>User-Friendly</strong> – simple operation</li>
+    <li>🌱 <strong>Eco-Friendly</strong> – sustainable and safe</li>
+    <li>🌈 <strong>Available in Multiple Colors</strong> – pastel shades preferred</li>
+  </ul>
+</div>
+
+<style>
+  .features {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .features h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #222;
+  }
+
+  .features ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 1rem;
+    color: #555;
+    transition: transform 0.2s;
+  }
+
+  .features li:hover {
+    transform: translateX(5px);
+    color: #1d3557;
+  }
+
+  .features li strong {
+    color: #000;
+  }
+
+  @media (max-width: 768px) {
+    .features li {
+      font-size: 0.95rem;
+    }
+  }
+</style>
+    </div>
+    
+  </div>
+
+  <h2>Product Gallery</h2>
+  <div class="gallery">
+    <img src="https://i.pinimg.com/1200x/7a/89/76/7a8976632ac81a2d50fa01bb3f1bb57b.jpg" alt="Head Band">
+    <img src="https://i.pinimg.com/736x/3f/bf/41/3fbf412c6821a8b314ef07dc4ea9b452.jpg" alt="scrunchie">
+    <img src="https://i.pinimg.com/736x/25/71/48/2571487bbd42c3391cf606bd4a82af6b.jpg" alt="Large Bow">
+    <img src="https://i.pinimg.com/1200x/ca/5c/f5/ca5cf5e08f3dbb927c925b57a7e1d708.jpg" alt="All Image">
+  </div>
+
+</div>
+</body>
+</html>
